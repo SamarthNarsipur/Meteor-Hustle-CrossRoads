@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meteor Hustle : Web Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gamecanvas" width="800" height="600"></canvas>
+        <div id="hud">
+            <div class="hud-item">COINS: <span id="coin-count">0</span> / 15</div>
+            <div class="hud-item">SCORE: <span id="score-count">0</span></div>
+            <div class="hud-item">SHIELD: <span id="shield-bar">100%</span></div>
+        </div>
+
+        <div id="start-screen" class="overlay">
+            <h1>METEOR HUSTLE</h1>
+            <p>Dodge the falling Asteroids. Collect 15 energy coins to trigger hyper-jump.</p>
+            <span>[A / D] or [LEFT / RIGHT] to Move</span>
+            <span>[SPACE] to Dash (Cooldown: 2s)</span>
+            <button id="start-btn">LAUNCH SHIP</button>
+        </div>
+
+        <div id="game-over-screen" class="overlay hidden">
+            <h1 class="danger-text">HULL BREACHED</h1>
+            <p>Final Score: <span id="final-score">0</span></p>
+            <button id="restart-btn">TRY AGAIN</button>
+        </div>
+
+        <div id="win-screen" class="overlay hidden">
+            <h1 class="win-text">SECTOR CLEARED</h1>
+            <p>ALL 15 coins secured! Hyper-jump successful.</p>
+            <p>Final Score: <span id="win-score">0</span></p>
+            <button id="play-again-btn">NEXT SECTOR</button>
+        </div>
+    </div>
+
+    <script src="audio.js"></script>
+    <script src="game.js"></script>
+</body>
+
+</html>
