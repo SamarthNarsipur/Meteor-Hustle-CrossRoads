@@ -1,6 +1,7 @@
 # meteor hustle
 
 a simple 2d retro space arcade game i built from scratch using just html, css, and vanilla javascript. no godot, no libraries, no external assets—just pure browser code.
+<img width="1917" height="962" alt="Screenshot 2026-11-30 180148" src="https://github.com/user-attachments/assets/36a61cad-c142-4b7b-b038-94222bd8d58f" />
 
 ## what it is
 
@@ -18,6 +19,7 @@ you fly a small ship through an asteroid field trying to grab 15 energy coins to
 
 - `A` / `D` or `Left` / `Right` arrows to move
 - `Space` to dash
+<img width="1917" height="966" alt="Screenshot 2026-11-30 180252" src="https://github.com/user-attachments/assets/f391bd9f-d474-4c4c-8a6f-e1c66bdcb76e" />
 
 ## how to play
 
@@ -28,6 +30,7 @@ since there are no dependencies or build steps, running it is super easy:
 3. double click `index.html` and it opens straight in your browser
 
 or, I have a live page of this game on github pages you can use that too! 
+<img width="1917" height="963" alt="Screenshot 2026-11-30 180201" src="https://github.com/user-attachments/assets/f2b2369c-e223-4e6e-ab1a-2632f490f938" />
 
 ## files
 
